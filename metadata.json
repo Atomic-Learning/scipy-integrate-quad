@@ -19,7 +19,8 @@
         "python-scientific-notation"
     ],
     "related": [
-        "scipy-integration"
+        "scipy-integration",
+        "scipy-integrate-quad-args"
     ],
     "python_packages": [
         "scipy"
