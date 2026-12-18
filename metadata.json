@@ -16,10 +16,10 @@
         "programming-calling-functions",
         "python-importing-from-submodules-in-packages",
         "python-tuples",
-        "python-scientific-notation",
-        "scipy-integration"
+        "python-scientific-notation"
     ],
     "related": [
+        "scipy-integration"
     ],
     "python_packages": [
         "scipy"
