@@ -18,5 +18,8 @@
         "python-tuples"
     ],
     "related": [
+    ],
+    "python_packages": [
+        "scipy"
     ]
 }
