@@ -10,7 +10,7 @@
         "scipy",
         "calculus"
     ],
-    "duration": 3,
+    "duration": 4,
     "prerequisites": [
         "maths-definite-integrals",
         "programming-calling-functions",
