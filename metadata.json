@@ -15,7 +15,8 @@
         "maths-definite-integrals",
         "programming-calling-functions",
         "python-importing-from-submodules-in-packages",
-        "python-tuples"
+        "python-tuples",
+        "python-scientific-notation"
     ],
     "related": [
     ],
