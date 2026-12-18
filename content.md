@@ -1,4 +1,4 @@
-The function [scipy.integrate.quad()](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.quad.html){.python} is used to calculate definite integrals of a given function over a specified interval. It returns a tuple containing the computed integral and an estimate of the absolute error.
+The function [scipy.integrate.quad()](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.quad.html){.python} is used to calculate definite integrals of a given function over a specified interval.
 
 # Example
 
