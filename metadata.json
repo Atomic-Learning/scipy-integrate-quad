@@ -21,7 +21,8 @@
     ],
     "related": [
         "scipy-integration",
-        "scipy-integrate-quad-args"
+        "scipy-integrate-quad-args",
+        "exercise-scipy-quad-evaluating-integrals"
     ],
     "python_packages": [
         "scipy"
